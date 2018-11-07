@@ -1,6 +1,12 @@
 # CS454-Automated_patching_using_GP
 
 ## UPCOMING DEADLINES & MEETINGS
+**November 9th (Friday), 17:30~19:00**
+```
+1. Project status update
+2. Project work
+```
+
 **November 12th (Monday), 15:00~until done**
 ```
 1. Project status update
