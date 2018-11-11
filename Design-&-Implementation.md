@@ -6,7 +6,9 @@ An individual in the population is defined as a **sequence of edits** where:
 **1. An edit** = one replace/insert/delete mutation operation (e.g. INSERT Node63 Node55, where Node63 is a source and will be inserted after Node55 that is a target). In the system, an edit is represented as a **Patch** object
 
 **2. A sequence of edits** = a list containing 1 or more edits(Patch objects), e.g.:
+
  Edit1: INSERT Node63 Node55
+
  Edit2: REPLACE Node44 Node55
 
 **Therefore, one Individual is represented as a List of Patches = a Sequence of Edits**
