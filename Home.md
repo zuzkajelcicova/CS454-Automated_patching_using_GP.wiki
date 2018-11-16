@@ -31,13 +31,35 @@
 1. Paper presentation (ca. 30 mins)
 ```
 
-## Final project presentations (possible spots)
+**November 19th (Monday), 15:00~until done**
 ```
-1. November 27th (Tuesday)
-2. December 4th (Tuesday)
-3. December 6th (Thursday)
+1. Finalizing project
+2. Experiments
 ```
 
-## PROJECT WORK DEADLINE (coding) ~November 26/27th (depends when we have our final presentation)
-## PROJECT WORK DEADLINE (paper writing) ~December 12th
+**November 21st (Wednesday), 15:00~until done**
+```
+1. Finalizing project
+2. Experiments
+```
+
+**EXTRA DAYS IF NEEDED - November 24th~25th (Weekend), ~until done**
+```
+1. Finalizing project
+2. Experiments
+3. Final presentation
+```
+
+**November 26th (Monday), 15:00~until done**
+```
+1. Final presentation
+```
+
+## Final project presentation
+```
+November 27th (Tuesday), 13:00~14:30**
+```
+
+## PROJECT WORK DEADLINE (code freeze) ~November 23rd
+## PROJECT WORK DEADLINE (paper writing freeze) ~December 12th
 ## EXAM December 11th
