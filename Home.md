@@ -33,7 +33,7 @@
 
 **November 19th (Monday), 15:00~until done**
 ```
-1. Finalizing project
+1. Finalizing project - done with coding, merging modules!
 2. Experiments
 ```
 
